@@ -1,0 +1,20 @@
+{
+    "notice": {
+        "enable": true,
+        "content": "欢迎使用本软件！本次更新优化了多项功能，修复已知问题，建议尽快更新至最新版本。如遇到问题可联系开发者反馈。"
+    },
+    "update": {
+        "title": "v1.2.0 功能优化版本",
+        "version": "1.2.0",
+        "updateTime": "2026-12-05",
+        "forceUpdate": false,
+        "updateContent": [
+            "修复部分场景下崩溃bug",
+            "优化界面加载速度",
+            "新增导出功能",
+            "调整部分交互逻辑"
+        ],
+        "androidUrl": "https://example.com/app/android/app-v1.2.0.apk",
+        "windowsUrl": "https://example.com/app/windows/app-v1.2.0.zip"
+    }
+}
